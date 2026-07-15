@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Wi-Fi Security Checklist</title>
+</head>
+
+<body>
+
+<h1>📶 Wi-Fi Security Checklist</h1>
+
+<p>Check your Wi-Fi safety:</p>
+
+<input type="checkbox"> Change Router Password
+<br><br>
+
+<input type="checkbox"> Use WPA2/WPA3 Security
+<br><br>
+
+<input type="checkbox"> Create Strong Password
+<br><br>
+
+<input type="checkbox"> Disable WPS
+<br><br>
+
+<input type="checkbox"> Update Router Firmware
+<br><br>
+
+<button onclick="check()">Check Security</button>
+
+<h2 id="result"></h2>
+
+
+<script>
+
+function check(){
+
+let boxes = document.querySelectorAll("input");
+
+let score = 0;
+
+
+for(let i=0; i<boxes.length; i++){
+
+    if(boxes[i].checked){
+        score++;
+    }
+
+}
+
+
+document.getElementById("result").innerHTML =
+"Your Security Score: " + score + "/5";
+
+}
+
+</script>
+
+
+</body>
+
+</html>
